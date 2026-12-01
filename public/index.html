@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Transpilador</title>
+</head>
+
+<body>
+    <div class="container mt-5">
+        <h1 class="text-primary mb-4">Transpilador Python a JS</h1>
+        <p class="lead">Escribe tu código Python a la izquierda y presiona el botón para ver el resultado en JavaScript.</p>
+
+        <!-- Fila para los TextAreas -->
+                <!-- Fila para los TextAreas y Botones -->
+        <div class="row mt-4">
+            <!-- Columna de Python -->
+            <div class="col-md-5 d-flex flex-column">
+                <label for="python-code" class="form-label fw-bold">Código Python</label>
+                <textarea id="python-code" class="form-control code-editor flex-grow-1 mb-3" rows="15" placeholder="print('Hola mundo')&#10;print('Adios')"></textarea>
+                
+                <!-- BOTÓN LIMPIAR -->
+                <button id="btn-limpiar" class="btn btn-outline-danger w-100">
+                    Limpiar Formulario
+                </button>
+            </div>
+
+            <!-- Columna del Botón Central -->
+            <div class="col-md-2 d-flex flex-column justify-content-center align-items-center">
+                <!-- BOTÓN TRANSPILAR -->
+                <button id="btn-transpilar" class="btn btn-success w-100 mb-3 py-3 fw-bold">
+                    Transpilar 
+                </button>
+            </div>
+
+            <!-- Columna de JavaScript -->
+            <div class="col-md-5 d-flex flex-column">
+                <label for="js-code" class="form-label fw-bold">Código JavaScript</label>
+                <textarea id="js-code" class="form-control code-editor flex-grow-1 mb-3" rows="15" readonly placeholder="El resultado aparecerá aquí..."></textarea>
+                
+                <!-- BOTÓN COPIAR -->
+                <button id="btn-copiar" class="btn btn-outline-primary w-100">
+                    Copiar Código Resultante
+                </button>
+            </div>
+        </div>
+    </div>
+
+       <script src="./bundle.js"></script>
+</body>
+
+</html>

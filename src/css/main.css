@@ -1,0 +1,14 @@
+.code-editor {
+    font-family: 'Courier New', Courier, monospace; /* Fuente tipo código */
+    font-size: 14px;
+    background-color: #1e1e1e; /* Fondo oscuro */
+    color: #d4d4d4; /* Texto claro */
+    border: 1px solid #333;
+    resize: none; /* Evita que el usuario deforme el textarea */
+}
+
+.code-editor:focus {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    box-shadow: 0 0 0 0.25rem rgba(40, 167, 69, 0.25); /* Borde verde al enfocar */
+}
