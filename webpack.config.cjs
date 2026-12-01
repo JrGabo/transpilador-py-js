@@ -6,13 +6,15 @@ module.exports = {
     output: {
         filename: 'bundle.js',
         path: path.resolve(__dirname, 'dist'),
-        clean: true
+        clean: true,
+        publicPath: 'transpilador-py-js' // <-- AÑADE ESTA LÍNEA
+        
     },
     devServer: {
         static: {
             directory: path.resolve(__dirname, 'dist')
         },
-        port: 8080,
+        port:8000,
         open: true
     },
     module: {
